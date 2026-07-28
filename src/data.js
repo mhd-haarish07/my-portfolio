@@ -22,5 +22,5 @@ export const CONTACT = {
   github: 'https://github.com/mhd-haarish07',
   githubHandle: 'mhd-haarish07',
   resume: 'Mohammed_Harish_Resume.pdf',
-  avatar: 'profile.jpg',
+  avatar: 'passport white.png',
 }
